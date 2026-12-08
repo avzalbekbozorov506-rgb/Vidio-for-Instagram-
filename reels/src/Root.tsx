@@ -5,6 +5,7 @@ import {QuizP6, QuizP6Cover, QP2_FRAMES} from './QuizPaper2';
 import {Muzlatkich, MUZ_FRAMES, MuzCover} from './Muzlatkich';
 import {Muzlatkich3D, MUZ3D_FRAMES, Muz3DCover} from './Muzlatkich3D';
 import {UyUch3D, UY_FRAMES, UyCover} from './UyUch3D';
+import {Choynak3D, CHOY_FRAMES, ChoynakCover} from './Choynak3D';
 import {Daftar, DAFTAR_FRAMES, DaftarCover} from './Daftar';
 import {Qongiroq, QONG_FRAMES, QongiroqCover} from './Qongiroq';
 
@@ -24,5 +25,7 @@ export const Root: React.FC = () => (
     <Composition id="Muz3DCover" component={Muz3DCover} durationInFrames={1} fps={30} width={1080} height={1920} />
     <Composition id="UyUch3D" component={UyUch3D} durationInFrames={UY_FRAMES} fps={30} width={1080} height={1920} />
     <Composition id="UyCover" component={UyCover} durationInFrames={1} fps={30} width={1080} height={1920} />
+    <Composition id="Choynak3D" component={Choynak3D} durationInFrames={CHOY_FRAMES} fps={30} width={1080} height={1920} />
+    <Composition id="ChoynakCover" component={ChoynakCover} durationInFrames={1} fps={30} width={1080} height={1920} />
   </>
 );
